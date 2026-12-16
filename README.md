@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of ekumanov/flarum-ext-header-title.** Not for installation: use [Packagist](https://packagist.org/packages/ekumanov/flarum-ext-header-title) or the [upstream repository](https://github.com/ekumanov/flarum-ext-header-title).
 
-**0** versions archived · Latest: [`v1.1.0`](https://github.com/flarchive/ekumanov-flarum-ext-header-title/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.0`
+**2** versions archived · Latest: [`v1.1.0`](https://github.com/flarchive/ekumanov-flarum-ext-header-title/tree/archive/v1.1.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-16 | `^2.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-header-title/tree/archive/v1.0.0) |
+| `v1.1.0` | 2026-12-16 | `^2.0` | [Browse](https://github.com/flarchive/ekumanov-flarum-ext-header-title/tree/archive/v1.1.0) |
 
 Catalog entry: [packages/ekumanov-flarum-ext-header-title.json](https://github.com/flarchive/archive-index/blob/main/packages/ekumanov-flarum-ext-header-title.json)
 
