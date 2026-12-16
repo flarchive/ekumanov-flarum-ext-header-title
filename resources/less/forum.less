@@ -1,0 +1,76 @@
+.HeaderDiscussionTitle {
+  display: none;
+}
+
+@media @tablet-up {
+  .Header-primary:has(> .HeaderDiscussionTitle) {
+    display: flex;
+    align-items: center;
+  }
+
+  .Header-primary:has(> .HeaderDiscussionTitle) > .HeaderDiscussionTitle {
+    display: block;
+  }
+
+  .HeaderDiscussionTitle {
+    flex: 1 1 0;
+    min-width: 0;
+    container-type: inline-size;
+    text-align: center;
+    opacity: 0;
+    // Hidden also means unfocusable and out of the accessibility tree. The
+    // delay lets the fade-out finish before the button disappears.
+    visibility: hidden;
+
+    &.is-visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 160ms ease, visibility 0s linear 160ms;
+
+      &.is-visible {
+        transition: opacity 160ms ease, visibility 0s;
+      }
+    }
+  }
+
+  // Header-coloured text is what core uses for the clickable forum title, so
+  // the title behaves the same way: a link-like button back to the first post.
+  .HeaderDiscussionTitle-button {
+    display: block;
+    max-width: calc(~"100% - 30px");
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 34px;
+    color: var(--header-color);
+    cursor: pointer;
+
+    // The ellipsis lives on an inner span: text-overflow on <button> itself
+    // has been unreliable outside Chromium.
+    span {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    .add-keyboard-focus-ring();
+  }
+
+  @container (max-width: 150px) {
+    .HeaderDiscussionTitle-button {
+      display: none;
+    }
+  }
+}

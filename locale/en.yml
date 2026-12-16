@@ -1,0 +1,4 @@
+ekumanov-header-title:
+  forum:
+    # Accessible name of the header title button. {title} is the discussion title.
+    back_to_top: "{title} (back to the first post)"
